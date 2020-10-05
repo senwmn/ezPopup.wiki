@@ -1,4 +1,4 @@
-## # ezPopup guide
+# ezPopup guide
 Welcome to the ezPopup guide, I hope you enjoy and find my plugin useful.
 
 ### Getting started
@@ -16,32 +16,29 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     let variableName = new ezPopup({
      // Leaving blank will automatically override with the default options, **see more here**.
-
     });
 
 #### 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
 ### Manually insert:
-    `  
+     
     let variableName = new ezPopup({     
         content: 'content to appear in my popup'
-      });`
+     });
 
 ### Or grab from HTML structure:
-    `<div class="ez" id="test">`  
-    `content to appear in my popup`  
-    `<img src="path/to/image/image.jpg" alt="">`  
-    `</div>`  
+    <div class="ez" id="test">
+      <p>content to appear in my popup</p> 
+      <img src="path/to/image/image.jpg" alt="">
+    </div>
 
-    Simply add the class of 'ez' to any div or element that will wrap the content you want to appear in your popup. Its also important to 
-    add a unique ID to each block you wish to be used as a template for ezPopup, you can then refer back to it later on.
+Simply add the class of 'ez' to any div or element that will wrap the content you want to appear in your popup. Its also important to add a unique ID to each block you wish to be used as a template for ezPopup, you can then refer back to it later on.
 
-    Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, 
-    videos and any HTML tag you can think of. 
+Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, videos and any HTML tag you can think of. 
 
-    Then assign the HTML block to the content value inside the ezPopup object:
+Then assign the HTML block to the content value inside the ezPopup object:
  
-    `let a = document.getElementById('test');`  
-    `let variableName = new ezPopup({ content: a })`
+    let a = document.getElementById('test'); 
+    let variableName = new ezPopup({ content: a })
 
 #### 3.  Attach a trigger so your popup knows when to pop-up:
 
