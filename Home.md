@@ -53,7 +53,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     Then attach any event listener you like:
 
     `document.querySelector('.trigger').addEventListener('click',function(){`  
-    `variableName.open();`  
+        `variableName.open();`  
     `})`
 
     NOTE: It doesn't matter how you target the trigger element, you can use getElementById() or QuerySelector() to return the trigger 
