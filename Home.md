@@ -38,5 +38,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     Then assign the HTML block to the content value inside the ezPopup object:
  
-    `let a = document.getElementById('test');`
-    `content: a`
+    `let a = document.getElementById('test');`  
+    `({ content: a })`
