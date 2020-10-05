@@ -26,9 +26,9 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
       });`
 
     ### Or grab from HTML structure
-    `<div class="ez" id="test">`
-    `content to appear in my popup`
-    `<img src="path/to/image/image.jpg" alt="">`
+    `<div class="ez" id="test">`   
+     `content to appear in my popup`   
+     `<img src="path/to/image/image.jpg" alt="">`
     `</div>`
 
       
