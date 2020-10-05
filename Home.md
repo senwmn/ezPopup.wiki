@@ -21,6 +21,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     ### manually insert
     `let variableName = new ezPopup({
+         
         content: 'content to appear in my popup'
       });`
 
