@@ -41,3 +41,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
  
     `let a = document.getElementById('test');`  
     `let variableName = new ezPopup({ content: a })`
+
+3.  Attach a trigger so your popup knows when to pop-up:
