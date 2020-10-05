@@ -17,7 +17,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `let variableName = new ezPopup({});`  
     Leaving blank will automatically override with the default options, **see more here**.
 
-2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
+#### 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
 
     ### Manually insert:
     `  
@@ -42,7 +42,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `let a = document.getElementById('test');`  
     `let variableName = new ezPopup({ content: a })`
 
-3.  Attach a trigger so your popup knows when to pop-up:
+#### 3.  Attach a trigger so your popup knows when to pop-up:
 
     `<div class="trigger" id="click-me">`  
     `Open popup`  
