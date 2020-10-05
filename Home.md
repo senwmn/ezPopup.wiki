@@ -14,5 +14,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
 1. Link your own local .js file and create a new object of the ezPopup class:
 
-`let variableName = new ezPopup({});`
+`let variableName = new ezPopup({});`  
 Leaving blank will automatically override with the default options, see more here.
