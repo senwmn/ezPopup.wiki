@@ -19,7 +19,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
 
-    ### Manually insert
+    ### Manually insert:
     `  
     let variableName = new ezPopup({     
         content: 'content to appear in my popup'
@@ -30,3 +30,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `content to appear in my popup`  
     `<img src="path/to/image/image.jpg" alt="">`  
     `</div>`
+    Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, 
+    videos and any HTML tag you can think of. 
