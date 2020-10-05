@@ -18,4 +18,5 @@ let popup1 = new ezPopup({
 // default options are automatically applied  
 // you can completely customise your own options ehre otherwise  
 })
+
 `
