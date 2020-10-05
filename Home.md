@@ -26,6 +26,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
       });`
 
     ### Or grab from HTML structure
+``fw``
       
 
     
