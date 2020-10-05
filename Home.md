@@ -50,4 +50,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     This can be any HTML tag that follows your projects styling.
 
-    Then attached any event listener you like:
+    Then attach any event listener you like:
+
+    `document.querySelector('.trigger').addEventListener('click',function(){`  
+    `variableName.open();`  
+    `})`
