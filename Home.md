@@ -44,17 +44,16 @@ Then assign the HTML block to the content value inside the ezPopup object:
 
 #### 3.  Attach a trigger so your popup knows when to pop-up:
 
-    `<div class="trigger" id="click-me">`  
-    `Open popup`  
-    `</div>`
+    <div class="trigger" id="click-me">  
+      <span>Open popup</span>  
+    </div>
+    (This can be any HTML tag that follows your projects styling so its super flexible).
 
-    This can be any HTML tag that follows your projects styling.
+Then attach any event listener you like:
 
-    Then attach any event listener you like:
-
-    `document.querySelector('.trigger').addEventListener('click',function(){`  
-        `variableName.open();`  
-    `})`
+    document.querySelector('.trigger').addEventListener('click',function(){`  
+        variableName.open();  
+    })`
 
     NOTE: It doesn't matter how you target the trigger element, you can use getElementById() or QuerySelector() to return the trigger 
     element. You could even use JQuery if that's more your cup of tea.
