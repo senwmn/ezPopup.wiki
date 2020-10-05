@@ -64,3 +64,16 @@ Then attach any event listener you like:
 ***
 
 ### Available options 
+
+Here's the current full list of options you can play around with:
+
+    let variableName = new ezPopup({  
+  
+        // core / basic 
+
+        content: 'example content', -> The content for the popup, accepts string or stored JS variable
+        ignoreTrigger: false, -> If set to true, will trigger popup as soon as the page loads, good for site notices etc
+        closeButton: true, -> If set to false, the popup close button will not be shown, user can still close though
+        overlay: true, -> If set to false, the popup will not have a background overlay
+        
+     });
