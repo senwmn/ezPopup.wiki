@@ -25,7 +25,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
         content: 'content to appear in my popup'
       });`
 
-    ### Grab from HTML structure
+    ### Or grab from HTML structure
       
 
     
