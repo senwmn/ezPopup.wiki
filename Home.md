@@ -106,3 +106,10 @@ Here's the current full list of options you can play around with:
         delay: 0 || false -> Set a delay for the time it takes the popup to open
         
      });
+
+#### You may also find a few of these methods could be useful:
+
+    variableName.open() -> Open the popup, usually attached to an event listener
+    variableName.close() -> close the popup, automatically bound to the close button, but you can also add to other elements
+    variableName.empty() -> Removes the current content inside the popup
+    variableName.change('text has changed') -> Changes the current content inside the popup, can take a string or JS variabe
