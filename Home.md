@@ -20,8 +20,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
 
     ### manually insert
-`let variableName = new ezPopup({
-    content: 'content to appear in my popup'
-  });`
+    `let variableName = new ezPopup({
+        content: 'content to appear in my popup'
+      });`
 
  
