@@ -12,4 +12,10 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
 ***
 
-1. Create your own local .js file and create a new object of the ezPopup class.
+1. Create your own local .js file and create a new object of the ezPopup class:
+`
+let popup1 = new ezPopup({
+// default options are automatically applied
+// you can completely customise your own options ehre otherwise
+})
+`
