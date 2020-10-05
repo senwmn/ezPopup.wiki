@@ -1,4 +1,4 @@
-# Welcome to the ezPopup wiki!
+# ezPopup guide
 I hope you enjoy and find my plugin useful.
 
 ### # Getting started
