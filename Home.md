@@ -60,3 +60,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     element. You could even use JQuery if that's more your cup of tea.
 
 ### That's it, you have a popup in 3 simple steps!
+
+
+***
+
+### Available options 
