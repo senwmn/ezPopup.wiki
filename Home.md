@@ -8,3 +8,8 @@ CSS => https://bit.ly/3jx51Oh
 JS =>  https://bit.ly/3d7dDbR
 
 Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip) a clone** of this project and manually link them in your project.
+
+
+***
+
+1. Create your own local .js file and create a new object of the ezPopup class.
