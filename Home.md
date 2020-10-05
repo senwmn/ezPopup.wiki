@@ -9,6 +9,8 @@ JS =>  https://bit.ly/3d7dDbR
 
 Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip) a clone** of this project and manually link them in your project.
 
+Be sure to add them to all the pages you want to use the plugin on, add the CSS in the head and the script below the closing body tag. Its also a good idea to load the script for this plugin before your own local script file.
+
 
 ***
 
