@@ -30,7 +30,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     <div class="ez" id="test">  
      content to appear in my popup  
      <img src="path/to/image/image.jpg" alt="">  
-    </div>`
+    </div>
+    `
 
 
 
