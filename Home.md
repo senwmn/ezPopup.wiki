@@ -55,8 +55,8 @@ Then attach any event listener you like:
         variableName.open();  
     })`
 
-    NOTE: It doesn't matter how you target the trigger element, you can use getElementById() or QuerySelector() to return the trigger 
-    element. You could even use JQuery if that's more your cup of tea.
+    NOTE: It doesn't matter how you target the trigger element, you could use getElementById(), QuerySelector(), add a onclick() handler in 
+    the HTML or you could even use JQuery if that's more your cup of tea.
 
 ### That's it, you have a popup in 3 simple steps!
 
