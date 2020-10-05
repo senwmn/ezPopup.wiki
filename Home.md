@@ -32,31 +32,3 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
       `content to appear in my popup`   
       `<img src="path/to/image/image.jpg" alt="">`  
     `</div>`
-
-      `barba.init({
-  transitions: [
-    {
-      name: "home",
-      sync: true,
-      to: {
-        namespace: ['home']
-      },
-      once() {},
-      leave() {},
-      enter() {}
-    }, {
-      name: "fade",
-      to: {
-        namespace: ['fade']
-      },
-      leave() {},
-      enter() {}
-    }
-  ]
-});`
-
-    
-
-
-
- 
