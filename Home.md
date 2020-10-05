@@ -47,3 +47,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `<div class="trigger" id="click-me">`  
     `Open popup`  
     `</div>`
+
+    This can be any HTML tag that follows your projects styling.
+
+    Then attached any event listener you like:
