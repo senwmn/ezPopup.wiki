@@ -43,3 +43,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `let variableName = new ezPopup({ content: a })`
 
 3.  Attach a trigger so your popup knows when to pop-up:
+
+    `<div class="trigger" id="click-me">`  
+    `Open popup`  
+    `</div>`
