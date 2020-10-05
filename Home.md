@@ -30,5 +30,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `content to appear in my popup`  
     `<img src="path/to/image/image.jpg" alt="">`  
     `</div>`  
+
+    Simply add the class of 'ez' to any div that will wrap the content you want to appear in your popup.
+
     Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, 
     videos and any HTML tag you can think of. 
