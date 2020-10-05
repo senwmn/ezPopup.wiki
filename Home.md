@@ -75,5 +75,24 @@ Here's the current full list of options you can play around with:
         ignoreTrigger: false, -> If set to true, will trigger popup as soon as the page loads, good for site notices etc
         closeButton: true, -> If set to false, the popup close button will not be shown, user can still close though
         overlay: true, -> If set to false, the popup will not have a background overlay
+        minWidth: 200, -> Sets the min width the popup is allowed to be, takes a number value
+        maxWidth: 800, -> Sets the max width the popup is allowed to be, takes a number value
         
+
+        // asthetics
+
+        color: '#fff', -> Sets the primary text colour inside the popup area
+        secondaryColor: 'green', -> Sets the secondary / accent colour
+        background: '#000', -> Sets the background colour of the content area
+        overlayColor: '#000', -> Sets the overlay colour
+        overlayOpacity: 0.6, -> Sets the overlay opacity
+        spacing: 35, -> Sets the active padding between the content and content box, can use % based value if given as a string,
+        flow: 'left', -> Sets the direction the content will flow
+        animation: true || 'string-value', -> Applies a CSS animation to the popup, if left on true or unset, default is applied (from top). 
+                                              Currently there are only a few animations that come ready to go, you could always write your own 
+                                              css keyframe style animations or use JS library, I'd recommend GSAP
+         
+
+
+
      });
