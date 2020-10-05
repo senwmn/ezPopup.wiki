@@ -51,9 +51,9 @@ Then assign the HTML block to the content value inside the ezPopup object:
 
 Then attach any event listener you like:
 
-    document.querySelector('.trigger').addEventListener('click',function(){`  
+    document.querySelector('.trigger').addEventListener('click',function(){ 
         variableName.open();  
-    })`
+    })
 
     NOTE: It doesn't matter how you target the trigger element, you could use getElementById(), QuerySelector(), add a onclick() handler in 
     the HTML or you could even use JQuery if that's more your cup of tea.
