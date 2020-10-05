@@ -56,5 +56,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `variableName.open();`  
     `})`
 
-    NOTE: It doesn't matter how you target the trigger element, you can use getElementById or QuerySelector to return the trigger element. 
-    You could even use JQuery if that's more your cup of tea.
+    NOTE: It doesn't matter how you target the trigger element, you can use getElementById() or QuerySelector() to return the trigger 
+    element. You could even use JQuery if that's more your cup of tea.
