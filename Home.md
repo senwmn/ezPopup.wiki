@@ -35,3 +35,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, 
     videos and any HTML tag you can think of. 
+
+    Then assign the HTML block to the content value inside the ezPopup object:
+ 
+    `let a = document.getElementById('test');`
+    `content: a`
