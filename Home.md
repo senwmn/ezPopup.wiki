@@ -14,7 +14,9 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
 1. Link your own local .js file and create a new object of the ezPopup class:
 
-    `let variableName = new ezPopup({});`  
+    `let variableName = new ezPopup({});`
+`let variableName = new ezPopup({`
+  
     Leaving blank will automatically override with the default options, **see more here**.
 
 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
@@ -31,7 +33,27 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
       `<img src="path/to/image/image.jpg" alt="">`  
     `</div>`
 
-      
+      `barba.init({
+  transitions: [
+    {
+      name: "home",
+      sync: true,
+      to: {
+        namespace: ['home']
+      },
+      once() {},
+      leave() {},
+      enter() {}
+    }, {
+      name: "fade",
+      to: {
+        namespace: ['fade']
+      },
+      leave() {},
+      enter() {}
+    }
+  ]
+});`
 
     
 
