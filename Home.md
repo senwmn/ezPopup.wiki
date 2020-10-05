@@ -8,4 +8,4 @@ CSS => http://penknifedesign-studio.com/ezPopup/ezPopup.css
 
 JS =>  http://penknifedesign-studio.com/ezPopup/ezPopup.js
 
-Or alternatively  a clone of this project and manually link them in your project.
+Or alternatively [download](https://github.com/senwmn/ezPopup/archive/main.zip) a clone of this project and manually link them in your project.
