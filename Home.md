@@ -17,5 +17,7 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `let variableName = new ezPopup({});`  
     Leaving blank will automatically override with the default options, **see more here**.
 
-2. Add content you want to appear in your popup either inside the 'content' value **or** referring from a HTML block:
+2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
+
+    ### manually insert
  
