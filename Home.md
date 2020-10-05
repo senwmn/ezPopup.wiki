@@ -31,8 +31,8 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
     `<img src="path/to/image/image.jpg" alt="">`  
     `</div>`  
 
-    Simply add the class of 'ez' to any div that will wrap the content you want to appear in your popup. Its also important to add a unique 
-    ID to each block you wish to be used as a template for ezPopup, you can then refer back to it later on.
+    Simply add the class of 'ez' to any div or element that will wrap the content you want to appear in your popup. Its also important to 
+    add a unique ID to each block you wish to be used as a template for ezPopup, you can then refer back to it later on.
 
     Naturally, you will be able to achieve much more advanced content in your popup if you insert using the HTMl way, including images, 
     videos and any HTML tag you can think of. 
