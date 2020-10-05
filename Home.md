@@ -58,3 +58,5 @@ Or alternatively **[download](https://github.com/senwmn/ezPopup/archive/main.zip
 
     NOTE: It doesn't matter how you target the trigger element, you can use getElementById() or QuerySelector() to return the trigger 
     element. You could even use JQuery if that's more your cup of tea.
+
+### That's it, you have a popup in 3 simple steps!
