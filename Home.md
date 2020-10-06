@@ -99,8 +99,8 @@ Here's the current full list of options you can play around with:
                            elements that only belong in certain types. 'simple (default)', 'yesno or yn', 'warning' and 'promo'
         theme: 'none' || false, -> There are currently 4 themes that can be applied for a quick ready made styling a feel. 
                                    'positive','negative' and 'neutral'
-        optionOne: 'Yes', -> Will only be accepted by the plugin if you have 'yesno' type set, sets the label for boolean option 1
-        optionTwo: 'No', -> -> Will only be accepted by the plugin if you have 'yesno' type set, sets the label for boolean option 2
+        optionOne: 'Yes', -> Will only be accepted by the plugin if you have 'yesno' type set, sets the label for boolean option 1 and ID
+        optionTwo: 'No', -> -> Will only be accepted by the plugin if you have 'yesno' type set, sets the label for boolean option 2 and ID
         enableScrollTrigger: false, -> If set to true you can allow for the popup to open on scroll
         scrollTrigger: 300, -> The offest from the top of the page or target element, when the viewport reaches, the popup will open
         delay: 0 || false -> Set a delay for the time it takes the popup to open
