@@ -17,7 +17,7 @@ Be sure to add them to all the pages you want to use the plugin on, add the CSS 
 #### 1. Link your own local .js file and create a new object of the ezPopup class:
 
     let variableName = new ezPopup({
-     // Leaving blank will automatically override with the default options, **see more here**.
+     // Leaving blank will automatically override with the default options
     });
 
 #### 2. Add content you want to appear in your popup either manually inside the 'content' value **or** referring from a HTML block:
